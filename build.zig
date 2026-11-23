@@ -1,5 +1,4 @@
 const std = @import("std");
-const rlz = @import("raylib_zig");
 
 pub fn build(b: *std.Build) !void {
     const target = b.standardTargetOptions(.{});
@@ -12,7 +11,6 @@ pub fn build(b: *std.Build) !void {
         .linux_display_backend = .Wayland,
     });
     const raylib = raylib_dep.module("raylib");
-    // const raylib_artifact = raylib_dep.artifact("raylib");
 
     const exe_mod = b.createModule(.{
         .root_source_file = b.path("src/main.zig"),

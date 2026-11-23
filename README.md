@@ -12,7 +12,7 @@ Run:
 
 ### License
 
-This project is Licensed under **GPL-3.0-or-later**.
+This project is licensed under **GPL-3.0-or-later**.
 
 ### Thanks to
 
